@@ -1,0 +1,39 @@
+{
+  "_note": "实测标定数据（2323 confusiontransposed，2026-12）",
+  "formula": "score = 100/(1+log_1.5(t_avg/T))",
+  "T_us": 3.21,
+  "iter_per_unit": 35,
+  "ns_per_iter": 2.041,
+  "baseline": {
+    "score": 53.99,
+    "t_hid_us": 4.594,
+    "t_vis_us": 4.0
+  },
+  "measured_points": [
+    {"D": 0,    "score": 53.99, "t_hid_us": 4.594,  "delta_score": 0.0},
+    {"D": 20,   "score": 40.52, "t_hid_us": 6.023,  "delta_score": -13.47},
+    {"D": 40,   "score": 33.78, "t_hid_us": 7.451,  "delta_score": -20.21},
+    {"D": 60,   "score": 29.67, "t_hid_us": 8.880,  "delta_score": -24.32},
+    {"D": 100,  "score": 24.82, "t_hid_us": 11.738, "delta_score": -29.18},
+    {"D": 200,  "score": 19.35, "t_hid_us": 18.881, "delta_score": -34.64},
+    {"D": 400,  "score": 15.31, "t_hid_us": 33.168, "delta_score": -38.69},
+    {"D": 800,  "score": 12.42, "t_hid_us": 61.742, "delta_score": -41.57},
+    {"D": 1600, "score": 10.35, "t_hid_us": 118.890,"delta_score": -43.64},
+    {"D": 3200, "score": 8.84,  "t_hid_us": 233.186,"delta_score": -45.16}
+  ],
+  "noise": {
+    "sample_count": 239,
+    "score_mean": 56.953,
+    "score_sd": 1.091,
+    "score_range": [54.01, 59.56]
+  },
+  "bandwidth": {
+    "score_range_available": 47.89,
+    "level_spacing_sigma": 2.0,
+    "level_spacing_score": 2.18,
+    "level_count": 22,
+    "bits_per_submission": 4.46
+  },
+  "nonuniform_levels_D": [0, 2.3, 4.8, 7.7, 11.0, 14.8, 19.1, 24.3, 30.4, 37.7],
+  "nonuniform_note": "前 10 档；间隔按 1/|dS/dD| 递增，让每档恰好 2σ"
+}
